@@ -1,0 +1,6 @@
+{
+  "name": "Undangan Pernikahan Ali & Nia",
+  "description": "Undangan Pernikahan Digital Elegan untuk M. Ali Mustakim & Nia Gemelia dengan hitung mundur, peta navigasi, RSVP, ucapan doa, dan musik latar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

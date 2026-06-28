@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Great+Vibes&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-wedding: "Great Vibes", cursive;
+  
+  --color-gold-50: #fefcf3;
+  --color-gold-100: #fbf5df;
+  --color-gold-200: #f4e3b1;
+  --color-gold-300: #ebd083;
+  --color-gold-400: #e2bd5c;
+  --color-gold-500: #d4a331;
+  --color-gold-600: #b98624;
+  --color-gold-700: #99671d;
+  --color-gold-800: #7b4f1b;
+  --color-gold-900: #643f19;
+  
+  --color-burgundy-50: #fdf4f5;
+  --color-burgundy-100: #fbe5e8;
+  --color-burgundy-200: #f5ccd2;
+  --color-burgundy-300: #ebaaaf;
+  --color-burgundy-400: #dc7981;
+  --color-burgundy-500: #c94c56;
+  --color-burgundy-600: #b2333e;
+  --color-burgundy-700: #94242e;
+  --color-burgundy-800: #7a1f27;
+  --color-burgundy-900: #661c23;
+}
+
+/* Custom fade effects and animation helpers */
+@keyframes pulse-slow {
+  0%, 100% { opacity: 0.3; transform: scale(1); }
+  50% { opacity: 0.6; transform: scale(1.05); }
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 8s infinite ease-in-out;
+}
+
+/* Custom scrollbar for an elegant look */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #fdfdfd;
+}
+::-webkit-scrollbar-thumb {
+  background: #d4a331;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b98624;
+}
+
+/* Base body styles */
+body {
+  background-color: #faf8f5;
+  color: #2c2925;
+  overflow-x: hidden;
+}
+
